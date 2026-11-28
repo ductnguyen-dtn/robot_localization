@@ -348,3 +348,7 @@ above) in the same workspace, and `scipy` (used in place of
    See [`bags/README.md`](bags/README.md) for what's in it, including an
    earlier run kept for before/after comparison, and which displays to
    add in RViz.
+
+## AI Use Statement
+
+AI assistance (Claude Code) was used selectively in this project, and not for the core algorithm. The particle filter itself, implementation of the odometry motion model, the likelihood-field measurement model, weighted pose estimation, and resampling, was written without AI assistance. AI was used for a later cleanup pass on `pf.py` (removing dead code and an unused import, fixing a docstring) and for help finishing portions of this writeup. The git history reflects this directly: commits are co-authored by Claude only where AI assistance was used.
